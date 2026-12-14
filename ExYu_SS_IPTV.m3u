@@ -1,544 +1,79 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="RTS1.rs" group-title="Channels",RTS 1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5ZUk3ck.png",Alternativna (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.1:22001
-#EXTINF:-1 tvg-id="RTS2.rs" group-title="Channels",RTS 2
+https://vpn.komtel.ba/hls/mylivestream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/01bZ5rw.png",BHRT (jgl)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.2:22002
-#EXTINF:-1 tvg-id="RTS3.rs" group-title="Channels",RTS 3
+https://bhrtstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DUBvfWb.png",BN (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.3:22003
-#EXTINF:-1 tvg-id="RTSHD.rs" group-title="Channels",RTS HD
+https://rtvbn.tv:8080/live/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tOlN5Rz.png",Belle Amie (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.4:22004
-#EXTINF:-1 tvg-id="o2tv" group-title="Channels",O2.TV
+http://92.60.238.10:1935/live/belleamie/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QORHrXu.png",CG 1 (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.5:22005
-#EXTINF:-1 tvg-id="Prva.rs" group-title="Channels",PRVA
+http://cdn3.bcdn.rs:1935/cg1/smil:cg1.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WECmUKH.png",CG 2 (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.6:22006
-#EXTINF:-1 tvg-id="TVPINK.rs" group-title="Channels",PINK
+http://cdn3.bcdn.rs:1935/cg2/smil:cg2.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0ZT3Bc2.png",CG 3 (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.7:22007
-#EXTINF:-1 tvg-id="happytv.sr" group-title="Channels",HAPPY
+https://parlament.rtcg.me:1936/pr/smil:parlament.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="",CG MNE (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.8:22008
-#EXTINF:-1 tvg-id="ext" group-title="Channels",TV BELLE AMIE
+https://webtvstream.bhtelecom.ba/tvcg_mne.m3u8
+#EXTINF:-1 tvg-logo="",Happy (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.9:22009
-#EXTINF:-1 tvg-id="NTV.uk" group-title="Channels",NTV
+https://stream1.happytv.rs/Happytv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HBPnUD5.png",Kurir (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.10:22010
-#EXTINF:-1 tvg-id="ext" group-title="Channels",N1 Srb HD
+https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
+#EXTINF:-1 tvg-logo="",M (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.11:22011
-#EXTINF:-1 tvg-id="studio-b-yu.sr" group-title="Channels",Studio B
+https://live.tv-m.net/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dua57HD.png",Narodna (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.12:22012
-#EXTINF:-1 tvg-id="GrandNarodna.rs" group-title="Channels",Grand
+https://edge8.pink.rs/narodnatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8ugnFa3.png",Pi (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.13:22013
-#EXTINF:-1 tvg-id="PrvaPlus.rs" group-title="Channels",Prva Plus
+http://stream.pikanal.rs/pikanal/pgm.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/66wHb7E.png",Pink (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.14:22014
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Srpska Naucna TV
+https://edge8.pink.rs/pinktv/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/512px-Russia-today-logo.svg.png",RT Balkan (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.15:22015
-#EXTINF:-1 tvg-id="ext" group-title="Channels",RTL Croatia World
+https://rt-srb.rttv.com/dvr/rtbalkan/playlist_1600Kb.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2Sgs5gM.png",RTRS (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.16:22016
-#EXTINF:-1 tvg-id="ext" group-title="Channels",CineStar SRB
+http://parh.rtrs.tv:1935/tv/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CG44YT3.png",RTV 1 (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.18:22018
-#EXTINF:-1 tvg-id="ext" group-title="Channels",CineStar A&T SRB
+http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/skpr66t.png",RTV 2 (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.19:22019
-#EXTINF:-1 tvg-id="ext" group-title="Channels",CineStar Fantasy
+http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
+#EXTINF:-1 tvg-logo="",RTV HB (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.20:22020
-#EXTINF:-1 tvg-id="ext" group-title="Channels",RTV Novi Pazar
+https://prd-hometv-live-open.spectar.tv/ERO_1_083/576p/chunklist.m3u8
+#EXTINF:-1 tvg-logo="",RTV Zenica (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.21:22021
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
+https://stream.rtvze.ba/live/123/123.m3u8
+#EXTINF:-1 tvg-logo="",Red (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.22:22022
-#EXTINF:-1 tvg-id="RTV1.rs" group-title="Channels",RTV 1
+https://edge8.pink.rs/redtv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/k875WTc.png",Studio B (net)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.23:22023
-#EXTINF:-1 tvg-id="RTV2.rs" group-title="Channels",RTV 2
+http://91.148.117.134:1935/studiob/studiob.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="",ATV Kosovo (jgl)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.24:22024
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/0nj-g63-92x-few/index.m3u8
+#EXTINF:-1 tvg-logo="",Pro 1 Kosovo (jgl)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.25:22025
-#EXTINF:-1 tvg-id="Eurochannel.pl" group-title="Channels",Eurochannel HD
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/nng-gki-l1j-n1z/index.m3u8
+#EXTINF:-1 tvg-logo="",T7 Kosovo (jgl)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.26:22026
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/tracks-v2a1/rewind-14400.ts.m3u8
+#EXTINF:-1 tvg-logo="",Al Jazeera Balkans (jgl)
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.27:22027
-#EXTINF:-1 tvg-id="ext" group-title="Channels",TV Bor
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.28:22028
-#EXTINF:-1 tvg-id="RussiaToday.uk" group-title="Channels",RT HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.29:22029
-#EXTINF:-1 tvg-id="RTRS.rs" group-title="Channels",RTRS
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.31:22031
-#EXTINF:-1 tvg-id="bn-sat.ba" group-title="Channels",BN SAT
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.32:22032
-#EXTINF:-1 tvg-id="RTRSPlus.ba" group-title="Channels",RTRS plus
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.33:22033
-#EXTINF:-1 tvg-id="ext" group-title="Channels",BK TV HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.34:22034
-#EXTINF:-1 tvg-id="BNMusic.ba" group-title="Channels",BN Music
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.35:22035
-#EXTINF:-1 tvg-id="ext" group-title="Channels",KCN
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.36:22036
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Kopernikus
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.37:22037
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Svet Plus
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.38:22038
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Action Plus HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.39:22039
-#EXTINF:-1 tvg-id="ext" group-title="Channels",TV Vranje
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.40:22040
-#EXTINF:-1 tvg-id="ext" group-title="Channels",TV Pirot
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.41:22041
-#EXTINF:-1 tvg-id="ext" group-title="Channels",NOVOSADSKA TV
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.43:22043
-#EXTINF:-1 tvg-id="ext" group-title="Channels",TV Istok
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.44:22044
-#EXTINF:-1 tvg-id="ext" group-title="Channels",T1
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.45:22045
-#EXTINF:-1 tvg-id="HAYATTVBIH.hr" group-title="Channels",HAYAT HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.46:22046
-#EXTINF:-1 tvg-id="HayatFolk.hr" group-title="Channels",HAYAT FOLK
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.47:22047
-#EXTINF:-1 tvg-id="hayat-plus.ba" group-title="Channels",HAYAT PLUS
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.48:22048
-#EXTINF:-1 tvg-id="HayatMusic.ba" group-title="Channels",HAYAT MUSIC
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.49:22049
-#EXTINF:-1 tvg-id="ext" group-title="Channels",HRT-TV1
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.50:22050
-#EXTINF:-1 tvg-id="ext" group-title="Channels",HRT-TV2
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.51:22051
-#EXTINF:-1 tvg-id="ext" group-title="Channels",HRT-TV3
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.52:22052
-#EXTINF:-1 tvg-id="ext" group-title="Channels",HRT-TV4
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.53:22053
-#EXTINF:-1 tvg-id="Jednotka.sk" group-title="Channels",SLO-TV1
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.54:22054
-#EXTINF:-1 tvg-id="STV2.uk" group-title="Channels",SLO-TV2
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.55:22055
-#EXTINF:-1 tvg-id="ext" group-title="Channels",SLO-TV3
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.56:22056
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.57:22057
-#EXTINF:-1 tvg-id="EuroNews.al" group-title="Channels",Euronews
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.58:22058
-#EXTINF:-1 tvg-id="ARTE.de" group-title="Channels",Arte HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.59:22059
-#EXTINF:-1 tvg-id="rt-doc" group-title="Channels",RT Doc
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.60:22060
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Discovery Serbia
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.61:22061
-#EXTINF:-1 tvg-id="AnimalPlanetHD.al" group-title="Channels",Animal Planet
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.62:22062
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.63:22063
-#EXTINF:-1 tvg-id="natgeo" group-title="Channels",Nat Geographic
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.64:22064
-#EXTINF:-1 tvg-id="NatGeoWild.uk" group-title="Channels",Nat Geo Wild HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.65:22065
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.66:22066
-#EXTINF:-1 tvg-id="MTVRocks.eu" group-title="Channels",MTV Rocks
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.67:22067
-#EXTINF:-1 tvg-id="CapitalTV.uk" group-title="Channels",CAPITAL TV
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.68:22068
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.69:22069
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Heart TV
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.70:22070
-#EXTINF:-1 tvg-id="VH1Classic.eu" group-title="Channels",VH1 Classic
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.71:22071
-#EXTINF:-1 tvg-id="CityTV.bg" group-title="Channels",City TV
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.72:22072
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.73:22073
-#EXTINF:-1 tvg-id="MTVHits.uk" group-title="Channels",MTV Hits
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.74:22074
-#EXTINF:-1 tvg-id="MusicChannel.ro" group-title="Channels",Music Channel
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.75:22075
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.76:22076
-#EXTINF:-1 tvg-id="ClublandTV.uk" group-title="Channels",Clubland TV
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.77:22077
-#EXTINF:-1 tvg-id="MTVEurope.cz" group-title="Channels",MTV Europe
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.78:22078
-#EXTINF:-1 tvg-id="VH1.eur" group-title="Channels",VH1
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.79:22079
-#EXTINF:-1 tvg-id="MTVDance.uk" group-title="Channels",MTV Dance
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.80:22080
-#EXTINF:-1 tvg-id="MTVLiveHD.al" group-title="Channels",MTV Live  HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.81:22081
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.82:22082
-#EXTINF:-1 tvg-id="Nickelodeon.uk" group-title="Channels",Nickelodeon
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.83:22083
-#EXTINF:-1 tvg-id="NickelodeonHD.al" group-title="Channels",Nickelodeon HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.84:22084
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Nick_Jr.
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.85:22085
-#EXTINF:-1 tvg-id="PINKKids.rs" group-title="Channels",Pink Kids
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.86:22086
-#EXTINF:-1 tvg-id="ext" group-title="Channels",DISNEY ME
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.87:22087
-#EXTINF:-1 tvg-id="Minimax.rs" group-title="Channels",Minimax
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.88:22088
-#EXTINF:-1 tvg-id="ext" group-title="Channels",DISJ1_CEMA
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.89:22089
-#EXTINF:-1 tvg-id="BabyTV.al" group-title="Channels",Baby TV
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.90:22090
-#EXTINF:-1 tvg-id="DuckTV.hr" group-title="Channels",ducktv
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.91:22091
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.92:22092
-#EXTINF:-1 tvg-id="Hayatovci.hr" group-title="Channels",HAYATOVCI
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.93:22093
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.94:22094
-#EXTINF:-1 tvg-id="PinkSuperKids.rs" group-title="Channels",Pink Super Kids
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.95:22095
-#EXTINF:-1 tvg-id="jimjam" group-title="Channels",JimJam EMEA
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.96:22096
-#EXTINF:-1 tvg-id="boec" group-title="Channels",Ginx
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.98:22098
-#EXTINF:-1 tvg-id="History.uk" group-title="Channels",History Channel
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.99:22099
-#EXTINF:-1 tvg-id="ext" group-title="Channels",DisChan
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.101:22101
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.102:22102
-#EXTINF:-1 tvg-id="Cinemania.hr" group-title="Channels",Cinemania
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.103:22103
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Outdoor Channel EMEA HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.104:22104
-#EXTINF:-1 tvg-id="Fightnetwork.gr" group-title="Channels",Fight Network
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.105:22105
-#EXTINF:-1 tvg-id="extreme-sports" group-title="Channels",Extreme EMEA
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.106:22106
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.107:22107
-#EXTINF:-1 tvg-id="SOS.hr" group-title="Channels",SOS Kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.108:22108
-#EXTINF:-1 tvg-id="ArenaSport1.hr" group-title="Channels",Arena Sport 1
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.109:22109
-#EXTINF:-1 tvg-id="ArenaSport2.hr" group-title="Channels",Arena Sport 2
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.110:22110
-#EXTINF:-1 tvg-id="ArenaSport3.hr" group-title="Channels",Arena Sport 3
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.111:22111
-#EXTINF:-1 tvg-id="ArenaSport4.rs" group-title="Channels",Arena Sport 4
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.112:22112
-#EXTINF:-1 tvg-id="SuperTennis.it" group-title="Channels",SUPERTENNIS HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.113:22113
-#EXTINF:-1 tvg-id="ext" group-title="Channels",ESP2 Int’l
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.115:22115
-#EXTINF:-1 tvg-id="Eurosport2.uk" group-title="Channels",Eurosport 2 HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.116:22116
-#EXTINF:-1 tvg-id="FoxLife.al" group-title="Channels",Fox Life
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.117:22117
-#EXTINF:-1 tvg-id="Fox.al" group-title="Channels",FOX
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.118:22118
-#EXTINF:-1 tvg-id="FoxCrime.al" group-title="Channels",Fox Crime
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.119:22119
-#EXTINF:-1 tvg-id="FoxMovies.pt" group-title="Channels",FOX Movies
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.120:22120
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.121:22121
-#EXTINF:-1 tvg-id="SciFi.pl" group-title="Channels",SciFi Universal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.122:22122
-#EXTINF:-1 tvg-id="Diva.svn" group-title="Channels",Diva
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.123:22123
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Fine Living SD EMEA
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.124:22124
-#EXTINF:-1 tvg-id="ComedyCentralExtra.uk" group-title="Channels",Comedy Central Extra
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.125:22125
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.126:22126
-#EXTINF:-1 tvg-id="PinkKuvar.rs" group-title="Channels",Pink Kuvar
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.127:22127
-#EXTINF:-1 tvg-id="24Kitchen.pt" group-title="Channels",24Kitchen HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.128:22128
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Food Network SD EMEA
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.129:22129
-#EXTINF:-1 tvg-id="FashionOne.uk" group-title="Channels",Fashion One
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.130:22130
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.131:22131
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Reality EMEA 1
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.132:22132
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal —
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.133:22133
-#EXTINF:-1 tvg-id="TLC.uk" group-title="Channels",TLC
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.134:22134
-#EXTINF:-1 tvg-id="ShortsTV.be" group-title="Channels",ShortsTV HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.135:22135
-#EXTINF:-1 tvg-id="AXNAdria.rs" group-title="Channels",AXN Adria
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.136:22136
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.137:22137
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.138:22138
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.139:22139
-#EXTINF:-1 tvg-id="TraceSport.uk" group-title="Channels",Trace Sport Stars HD
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.140:22140
-#EXTINF:-1 tvg-id="da_vinci-rus" group-title="Channels",DaVinci Learning
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.141:22141
-#EXTINF:-1 tvg-id="history" group-title="Channels",Viasat History (FSS)
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.143:22143
-#EXTINF:-1 tvg-id="viasat-nature" group-title="Channels",Viasat Nature East FSS
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.144:22144
-#EXTINF:-1 tvg-id="ext" group-title="Channels",TV1000 Balkan FSS
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.145:22145
-#EXTINF:-1 tvg-id="TVPINK.rs" group-title="Channels",Pink
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.146:22146
-#EXTINF:-1 tvg-id="Pink2.hr" group-title="Channels",Pink 2
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.147:22147
-#EXTINF:-1 tvg-id="Pink3.rs" group-title="Channels",Pink 3 Info
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.148:22148
-#EXTINF:-1 tvg-id="PinkExtra.svn" group-title="Channels",Pink Extra
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.149:22149
-#EXTINF:-1 tvg-id="PinkM.rs" group-title="Channels",Pink M
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.150:22150
-#EXTINF:-1 tvg-id="PINKBH.hr" group-title="Channels",Pink BH
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.151:22151
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Novi kanal
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.152:22152
-#EXTINF:-1 tvg-id="PinkMusic2.rs" group-title="Channels",Pink Music 2
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.153:22153
-#EXTINF:-1 tvg-id="PinkHits1.rs" group-title="Channels",Pink Hits 1
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.154:22154
-#EXTINF:-1 tvg-id="PinkHits2.rs" group-title="Channels",Pink Hits 2
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.155:22155
-#EXTINF:-1 tvg-id="PinkMusic3.rs" group-title="Channels",Bravo Music
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.156:22156
-#EXTINF:-1 tvg-id="ext" group-title="Channels",City Play
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.157:22157
-#EXTINF:-1 tvg-id="PinkFolk.svn" group-title="Channels",Pink Folk
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.158:22158
-#EXTINF:-1 tvg-id="PinkFolk2.rs" group-title="Channels",Pink Folk 2
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.159:22159
-#EXTINF:-1 tvg-id="PinkWestern.rs" group-title="Channels",Pink Western
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.160:22160
-#EXTINF:-1 tvg-id="PinkFamily.hr" group-title="Channels",Pink Family
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.161:22161
-#EXTINF:-1 tvg-id="PinkFilm.rs" group-title="Channels",Pink Film
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.162:22162
-#EXTINF:-1 tvg-id="PinkHorror.hr" group-title="Channels",Pink Horror
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.163:22163
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Pink Fashion
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.165:22165
-#EXTINF:-1 tvg-id="PinkKoncert.rs" group-title="Channels",Pink Koncert
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.166:22166
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Pink&Roll
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.167:22167
-#EXTINF:-1 tvg-id="ext" group-title="Channels",HA HA
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.168:22168
-#EXTINF:-1 tvg-id="ext" group-title="Channels",LOL
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.169:22169
-#EXTINF:-1 tvg-id="PinkPlus.se" group-title="Channels",Pink Plus
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.170:22170
-#EXTINF:-1 tvg-id="PinkComedy.hr" group-title="Channels",Pink Comedy
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.171:22171
-#EXTINF:-1 tvg-id="PinkCrime.rs" group-title="Channels",Pink Crime&Mystery
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.172:22172
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Pink Sci-Fi&Fantasy
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.173:22173
-#EXTINF:-1 tvg-id="PinkPremium.rs" group-title="Channels",Pink Premium
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.174:22174
-#EXTINF:-1 tvg-id="PinkMovies2.rs" group-title="Channels",Pink Romance
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.175:22175
-#EXTINF:-1 tvg-id="PinkThriller.rs" group-title="Channels",Pink Thriller
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.176:22176
-#EXTINF:-1 tvg-id="PinkAction.rs" group-title="Channels",Pink Action
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.177:22177
-#EXTINF:-1 tvg-id="PinkMovies.rs" group-title="Channels",Pink Movies
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.178:22178
-#EXTINF:-1 tvg-id="PinkSerije.rs" group-title="Channels",Pink Serije
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.179:22179
-#EXTINF:-1 tvg-id="PinkWorldCinema.rs" group-title="Channels",Pink World Cinema
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.180:22180
-#EXTINF:-1 tvg-id="PinkWorld.rs" group-title="Channels",Pink World
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.181:22181
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Pink http://www.htru.ru/ Show
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.182:22182
-#EXTINF:-1 tvg-id="PinkClassic.rs" group-title="Channels",Pink Classic
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.184:22184
-#EXTINF:-1 tvg-id="ext" group-title="Channels",Pink Style
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.185:22185
-#EXTINF:-1 tvg-id="PinkPedia.rs" group-title="Channels",Pink Pedia
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.186:22186
-#EXTINF:-1 tvg-id="PinkReality.rs" group-title="Channels",Pink Reality
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.187:22187
-#EXTINF:-1 tvg-id="PinkSoap.rs" group-title="Channels",Pink Soap
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.188:22188
-#EXTINF:-1 tvg-id="PinkZabava.rs" group-title="Channels",Pink Zabava
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.189:22189
-#EXTINF:-1 tvg-id="ArenaSport5.rs" group-title="Channels",Arena Sport 5
-#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
-http://176.67.211.6:15000/udp/239.1.1.190:22190
+https://live-hls-web-ajb.getaj.net/AJB/index.m3u8
