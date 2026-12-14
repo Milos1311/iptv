@@ -1,3 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Nova S" group-title="Srbija",Nova S
 https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
+#EXTM3U
+#EXTINF:-1 group-title="Sport",Arena Sport 1 Premium
+https://www.gledamsport.com/p/chan.php?ch=arena_sport_1_premium_sr.m3u8
