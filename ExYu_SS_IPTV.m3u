@@ -1,5 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="24 KITCHEN" group-title="Balkans" , 24 KITCHEN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 http://renetv.ipv64.de/live/play.php?stream=587942529a8ac3de115b6
 #EXTINF:-1 tvg-name="24 KITCHEN" group-title="Balkans" , 24 KITCHEN
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
