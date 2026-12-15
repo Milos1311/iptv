@@ -1,6 +1,1317 @@
-
 #EXTM3U
-#EXTINF:0 tvg-country="RS" tvg-logo="https://i.imgur.com/sU8UPPY.png" group-title="",Nova (1080p),Nova (Serbia) (1080p)
-https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas&checkedby:iptvcat.net
-#EXTINF:-1 group-title="Sport",Arena Sport 1 Premium
-aHR0cHM6Ly9icGtjYWNoZTcudGVsZWtvbS5tZTo0NDMvYnBrLXRva2VuLzFhYUB6aWJjYXUzbGZpYXF3YnVhbnVod2xjZWFpMWhrcWFhbnp3dXVmbGFhL0dsb2JhbE1hbmlmZXN0Lm1wZD9ia20tcXVlcnk=
+#EXTINF:-1 tvg-name="24 KITCHEN" group-title="Balkans" , 24 KITCHEN
+http://renetv.ipv64.de/live/play.php?stream=587942529a8ac3de115b6
+#EXTINF:-1 tvg-name="24 KITCHEN" group-title="Balkans" , 24 KITCHEN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=802245103c0ecad87f50d
+#EXTINF:-1 tvg-name="ADRIATIC SPORT 1" group-title="Balkans" , ADRIATIC SPORT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=364529120581ea95b961ad
+#EXTINF:-1 tvg-name="ADRIATIC SPORT 2" group-title="Balkans" , ADRIATIC SPORT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2665922581e6cfc1ac66e0
+#EXTINF:-1 tvg-name="ADRIATIC SPORT 3" group-title="Balkans" , ADRIATIC SPORT 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=274352784593dbc4bc85a4
+#EXTINF:-1 tvg-name="ALJAZEERA BALKANS" group-title="Balkans" , ALJAZEERA BALKANS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1631085200c8f39c93cf8d
+#EXTINF:-1 tvg-name="ALTERNATIVNA TV" group-title="Balkans" , ALTERNATIVNA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=11653634169e1078a0bc1a
+#EXTINF:-1 tvg-name="AMC" group-title="Balkans" , AMC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=22451945602dd4b5cfc974
+#EXTINF:-1 tvg-name="AMC" group-title="Balkans" , AMC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1283826463e4f5553a4b84
+#EXTINF:-1 tvg-name="ANIMAL PLANET" group-title="Balkans" , ANIMAL PLANET
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=216891888229828ed9e427
+#EXTINF:-1 tvg-name="ANIMAL PLANET" group-title="Balkans" , ANIMAL PLANET
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2260062238304903c6c81c
+#EXTINF:-1 tvg-name="ANIMAL PLANET" group-title="Balkans" , ANIMAL PLANET
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2913748672bdcf7ee3b2b6
+#EXTINF:-1 tvg-name="ARENA SPORT 1" group-title="Balkans" , ARENA SPORT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=30408733011ea7e1db255b
+#EXTINF:-1 tvg-name="ARENA SPORT 1" group-title="Balkans" , ARENA SPORT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4182867842cd8e1841263
+#EXTINF:-1 tvg-name="ARENA SPORT 1 HR" group-title="Balkans" , ARENA SPORT 1 HR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=79472391ca9d5b818073
+#EXTINF:-1 tvg-name="ARENA SPORT 1 PREMIUM" group-title="Balkans" , ARENA SPORT 1 PREMIUM
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=123835529604a3934e2a21
+#EXTINF:-1 tvg-name="ARENA SPORT 1 SRB" group-title="Balkans" , ARENA SPORT 1 SRB
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=23899836176ad539ab8cbe
+#EXTINF:-1 tvg-name="ARENA SPORT 10 HR" group-title="Balkans" , ARENA SPORT 10 HR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3991014499edfb3b18e13f
+#EXTINF:-1 tvg-name="ARENA SPORT 2 BIH" group-title="Balkans" , ARENA SPORT 2 BIH
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=144185773598d4a2fc8d88
+#EXTINF:-1 tvg-name="ARENA SPORT 2" group-title="Balkans" , ARENA SPORT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2522975011dfdc67182360
+#EXTINF:-1 tvg-name="ARENA SPORT 2 PREMIUM" group-title="Balkans" , ARENA SPORT 2 PREMIUM
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4094009774f305288064f8
+#EXTINF:-1 tvg-name="ARENA SPORT 2 SRB" group-title="Balkans" , ARENA SPORT 2 SRB
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=30865810604ac079e8f4b1
+#EXTINF:-1 tvg-name="ARENA SPORT 3" group-title="Balkans" , ARENA SPORT 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=348129490182c69f991518
+#EXTINF:-1 tvg-name="ARENA SPORT 3" group-title="Balkans" , ARENA SPORT 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1523289021a822c4efae57
+#EXTINF:-1 tvg-name="ARENA SPORT 3 SRB" group-title="Balkans" , ARENA SPORT 3 SRB
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2692901127529ffba0ec61
+#EXTINF:-1 tvg-name="ARENA SPORT 4" group-title="Balkans" , ARENA SPORT 4
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=21076715899f652f144b8d
+#EXTINF:-1 tvg-name="ARENA SPORT 4 BIH" group-title="Balkans" , ARENA SPORT 4 BIH
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=652966221797bb9a82faa
+#EXTINF:-1 tvg-name="ARENA SPORT 4" group-title="Balkans" , ARENA SPORT 4
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1343128228f5847a50b9da
+#EXTINF:-1 tvg-name="ARENA SPORT 4 SRB" group-title="Balkans" , ARENA SPORT 4 SRB
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=330321223870e4bbe29458
+#EXTINF:-1 tvg-name="ARENA SPORT 5" group-title="Balkans" , ARENA SPORT 5
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=10863691737f9fd90553a8
+#EXTINF:-1 tvg-name="ARENA SPORT 5" group-title="Balkans" , ARENA SPORT 5
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2118074007bb1c0a7470c8
+#EXTINF:-1 tvg-name="ARENA SPORT 5" group-title="Balkans" , ARENA SPORT 5
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=26280269380e37c03b169d
+#EXTINF:-1 tvg-name="ARENA SPORT 5 SRB" group-title="Balkans" , ARENA SPORT 5 SRB
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3549958285a9a009756186
+#EXTINF:-1 tvg-name="ARENA SPORT 6" group-title="Balkans" , ARENA SPORT 6
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1237870773251a936ea19
+#EXTINF:-1 tvg-name="ARENA SPORT PREMIUM 1" group-title="Balkans" , ARENA SPORT PREMIUM 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=20579120725fdf5fb31cf5
+#EXTINF:-1 tvg-name="ARENA SPORT PREMIUM 2" group-title="Balkans" , ARENA SPORT PREMIUM 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=102401788016d39c39ab3a
+#EXTINF:-1 tvg-name="ARENA SPORT PREMIUM 3" group-title="Balkans" , ARENA SPORT PREMIUM 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=6909032a503c702cdce
+#EXTINF:-1 tvg-name="AXN" group-title="Balkans" , AXN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=7776268411a9636d11230
+#EXTINF:-1 tvg-name="AXN" group-title="Balkans" , AXN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3876516998d315cd813786
+#EXTINF:-1 tvg-name="AXN" group-title="Balkans" , AXN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2587266077dc7cc47ec8e5
+#EXTINF:-1 tvg-name="AXN ADRIA" group-title="Balkans" , AXN ADRIA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=17819218088009714d075f
+#EXTINF:-1 tvg-name="AXN SPIN" group-title="Balkans" , AXN SPIN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=10994872106a54d11586c0
+#EXTINF:-1 tvg-name="AXN SPIN" group-title="Balkans" , AXN SPIN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1179697406459a0926b68f
+#EXTINF:-1 tvg-name="BABY TV" group-title="Balkans" , BABY TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=316611903338c264d770f8
+#EXTINF:-1 tvg-name="BALKAN TRIP" group-title="Balkans" , BALKAN TRIP
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3630683467b0b193590d82
+#EXTINF:-1 tvg-name="BALKANIKA" group-title="Balkans" , BALKANIKA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=239838413016b5dd14ff6c
+#EXTINF:-1 tvg-name="BBC EARTH" group-title="Balkans" , BBC EARTH
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1595188996878efb3cd1f8
+#EXTINF:-1 tvg-name="BBC EARTH" group-title="Balkans" , BBC EARTH
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=156139112874e38be70787
+#EXTINF:-1 tvg-name="BHT 1" group-title="Balkans" , BHT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3265703113697fd73b46b4
+#EXTINF:-1 tvg-name="BHT 1" group-title="Balkans" , BHT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=29429711468362269d686e
+#EXTINF:-1 tvg-name="BN" group-title="Balkans" , BN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=15458637276d90d80c390b
+#EXTINF:-1 tvg-name="BN MUSIC" group-title="Balkans" , BN MUSIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4907699299f6a947f3061
+#EXTINF:-1 tvg-name="BN MUSIC" group-title="Balkans" , BN MUSIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4462082855a3985b66f72
+#EXTINF:-1 tvg-name="BN2" group-title="Balkans" , BN2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=106188040309461de04087
+#EXTINF:-1 tvg-name="BRAVO MUSIC" group-title="Balkans" , BRAVO MUSIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=17914183347fc3f1efd2f3
+#EXTINF:-1 tvg-name="CARTOON NETWORK" group-title="Balkans" , CARTOON NETWORK
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=42017942020eefe2518e7e
+#EXTINF:-1 tvg-name="CBS REALITY" group-title="Balkans" , CBS REALITY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2577793279893c600b0332
+#EXTINF:-1 tvg-name="CC EXTRA" group-title="Balkans" , CC EXTRA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=86776546900526f7c47cc
+#EXTINF:-1 tvg-name="CINE+ SELECT 1" group-title="Balkans" , CINE+ SELECT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2523260552ceca2601be19
+#EXTINF:-1 tvg-name="CINE+ SELECT 10" group-title="Balkans" , CINE+ SELECT 10
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3551062827397b8f6201d
+#EXTINF:-1 tvg-name="CINE+ SELECT 2" group-title="Balkans" , CINE+ SELECT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=351938876089c2edb68054
+#EXTINF:-1 tvg-name="CINE+ SELECT 3" group-title="Balkans" , CINE+ SELECT 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3970282984eeda03b1e086
+#EXTINF:-1 tvg-name="CINE+ SELECT 4" group-title="Balkans" , CINE+ SELECT 4
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1585801720f25053be5155
+#EXTINF:-1 tvg-name="CINE+ SELECT 5" group-title="Balkans" , CINE+ SELECT 5
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1675968584a333eb81debd
+#EXTINF:-1 tvg-name="CINE+ SELECT 6" group-title="Balkans" , CINE+ SELECT 6
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=608516760a0f18b091d40
+#EXTINF:-1 tvg-name="CINE+ SELECT 7" group-title="Balkans" , CINE+ SELECT 7
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=421860136616a52683f33
+#EXTINF:-1 tvg-name="CINE+ SELECT 9" group-title="Balkans" , CINE+ SELECT 9
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2786438473d71a288685d0
+#EXTINF:-1 tvg-name="CINEMA TV BH" group-title="Balkans" , CINEMA TV BH
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3863662541fdb18fde973a
+#EXTINF:-1 tvg-name="CINEMANIA" group-title="Balkans" , CINEMANIA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=399920736918faad7434c4
+#EXTINF:-1 tvg-name="CINEMANIA" group-title="Balkans" , CINEMANIA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2763008054669bd5bc399b
+#EXTINF:-1 tvg-name="CINEMAX" group-title="Balkans" , CINEMAX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=27769191212bfc8705e9f7
+#EXTINF:-1 tvg-name="CINEMAX 1" group-title="Balkans" , CINEMAX 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=19896237114ceeec8b0a31
+#EXTINF:-1 tvg-name="CINEMAX 1" group-title="Balkans" , CINEMAX 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=26369609440d5c83c1431e
+#EXTINF:-1 tvg-name="CINEMAX 2" group-title="Balkans" , CINEMAX 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=85898504350420f5ab013
+#EXTINF:-1 tvg-name="CINEMAX 2" group-title="Balkans" , CINEMAX 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=825705807972828f9cad8
+#EXTINF:-1 tvg-name="CINEMAX 2" group-title="Balkans" , CINEMAX 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=329503571048dd5b05dc8
+#EXTINF:-1 tvg-name="CINESTAR" group-title="Balkans" , CINESTAR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=378017425108d07b1c3f21
+#EXTINF:-1 tvg-name="CINESTAR ACTION" group-title="Balkans" , CINESTAR ACTION
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1294430320bea354bd19b8
+#EXTINF:-1 tvg-name="CINESTAR ACTION TV" group-title="Balkans" , CINESTAR ACTION TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=387489210815540c310528
+#EXTINF:-1 tvg-name="CINESTAR COMEDY" group-title="Balkans" , CINESTAR COMEDY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1202980829e83455a5a6c0
+#EXTINF:-1 tvg-name="CINESTAR FANTASY" group-title="Balkans" , CINESTAR FANTASY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2089535721ac94151e1a33
+#EXTINF:-1 tvg-name="CINESTAR FANTASY" group-title="Balkans" , CINESTAR FANTASY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1868891312228548b63e83
+#EXTINF:-1 tvg-name="CINESTAR FANTASY" group-title="Balkans" , CINESTAR FANTASY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=24071047807e2b6692f637
+#EXTINF:-1 tvg-name="CINESTAR PREMIERE 1" group-title="Balkans" , CINESTAR PREMIERE 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2024576859151796865e6c
+#EXTINF:-1 tvg-name="CINESTAR PREMIERE 1" group-title="Balkans" , CINESTAR PREMIERE 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2090315961562cc724aaad
+#EXTINF:-1 tvg-name="CINESTAR PREMIERE 2" group-title="Balkans" , CINESTAR PREMIERE 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=105781185145982a642f0f
+#EXTINF:-1 tvg-name="CINESTAR PREMIERE 2" group-title="Balkans" , CINESTAR PREMIERE 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=993512041e9ac371b57a1
+#EXTINF:-1 tvg-name="CINESTAR TV" group-title="Balkans" , CINESTAR TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3677791084a678d0130879
+#EXTINF:-1 tvg-name="CINESTAR TV 1" group-title="Balkans" , CINESTAR TV 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=26695601489dc217c04b1f
+#EXTINF:-1 tvg-name="CINESTAR TV 2" group-title="Balkans" , CINESTAR TV 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3636345732b295b92a6c70
+#EXTINF:-1 tvg-name="CINESTAR TV 2" group-title="Balkans" , CINESTAR TV 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4087852378ca75b0b3c4e3
+#EXTINF:-1 tvg-name="CINESTAR TV ACTION" group-title="Balkans" , CINESTAR TV ACTION
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=373582184587e036b3fc67
+#EXTINF:-1 tvg-name="CINESTAR TV COMEDY" group-title="Balkans" , CINESTAR TV COMEDY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=540984857f6b8c77f674f
+#EXTINF:-1 tvg-name="CINESTAR TV PREMIERE 1" group-title="Balkans" , CINESTAR TV PREMIERE 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=35761897617c9fb88a49d2
+#EXTINF:-1 tvg-name="CINESTAR TV PREMIERE 2" group-title="Balkans" , CINESTAR TV PREMIERE 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=24583970737177e9f1c216
+#EXTINF:-1 tvg-name="CITY TV" group-title="Balkans" , CITY TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2973008054824cebd67e50
+#EXTINF:-1 tvg-name="CITY TV" group-title="Balkans" , CITY TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1794870373fde17ea26be3
+#EXTINF:-1 tvg-name="CITYPLAY" group-title="Balkans" , CITYPLAY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=31203720679fcf83568c3c
+#EXTINF:-1 tvg-name="CMC TV" group-title="Balkans" , CMC TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=234498314638f382878b38
+#EXTINF:-1 tvg-name="CRIME & INVESTIGATION" group-title="Balkans" , CRIME & INVESTIGATION
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=118465521690c4b3257097
+#EXTINF:-1 tvg-name="CRIME+ INVESTIGATION" group-title="Balkans" , CRIME+ INVESTIGATION
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1473638588670a2bcc4fa4
+#EXTINF:-1 tvg-name="DA VINCI" group-title="Balkans" , DA VINCI
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=23010266069e29e2f01a9b
+#EXTINF:-1 tvg-name="DA VINCI LEARNING" group-title="Balkans" , DA VINCI LEARNING
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2974948443d10ce55339a
+#EXTINF:-1 tvg-name="DISCOVERY" group-title="Balkans" , DISCOVERY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=255633671928831374b49c
+#EXTINF:-1 tvg-name="DISCOVERY CHANNEL" group-title="Balkans" , DISCOVERY CHANNEL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=39880846725dd6b2347295
+#EXTINF:-1 tvg-name="DISCOVERY CI" group-title="Balkans" , DISCOVERY CI
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=388934004777dbb0a6177a
+#EXTINF:-1 tvg-name="DISCOVERY ID" group-title="Balkans" , DISCOVERY ID
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=8584771412d4a94e2cfc6
+#EXTINF:-1 tvg-name="DISCOVERY SCIENCE" group-title="Balkans" , DISCOVERY SCIENCE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=155549274625ae18b03ac5
+#EXTINF:-1 tvg-name="DISCOVERY SCIENCE" group-title="Balkans" , DISCOVERY SCIENCE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2253936606186d75d416e0
+#EXTINF:-1 tvg-name="DISCOVERY WORLD" group-title="Balkans" , DISCOVERY WORLD
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3759973215412c6e3979d8
+#EXTINF:-1 tvg-name="DISNEY CHANEL" group-title="Balkans" , DISNEY CHANEL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1846596197cc876e7bac96
+#EXTINF:-1 tvg-name="DIVA" group-title="Balkans" , DIVA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1212461086a161d7e86a1c
+#EXTINF:-1 tvg-name="DIVA" group-title="Balkans" , DIVA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=926783964628707866c04
+#EXTINF:-1 tvg-name="DM SAT" group-title="Balkans" , DM SAT
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=32740589334fd4204bc09c
+#EXTINF:-1 tvg-name="DOBRA" group-title="Balkans" , DOBRA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=5192107b6c4e2ae0e17
+#EXTINF:-1 tvg-name="DOBRA DJECIJA" group-title="Balkans" , DOBRA DJECIJA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3171906554dcae08a32053
+#EXTINF:-1 tvg-name="DOBRA EXCLUSIVE" group-title="Balkans" , DOBRA EXCLUSIVE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=153756419891088fa34a26
+#EXTINF:-1 tvg-name="DOBRA ISLAMSKA" group-title="Balkans" , DOBRA ISLAMSKA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=956406027137e881be0d9
+#EXTINF:-1 tvg-name="DOBRA MUZICKA" group-title="Balkans" , DOBRA MUZICKA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=26415294977c79d9fdc90e
+#EXTINF:-1 tvg-name="DOBRA PLUS" group-title="Balkans" , DOBRA PLUS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1577904338e63adcf6b04a
+#EXTINF:-1 tvg-name="DOBRA SVADBA" group-title="Balkans" , DOBRA SVADBA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=31263127931d7a7627f5e4
+#EXTINF:-1 tvg-name="DOCUBOX" group-title="Balkans" , DOCUBOX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3222785648827d0a6b3249
+#EXTINF:-1 tvg-name="DOCUBOX" group-title="Balkans" , DOCUBOX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=467190435810ca006f8bb
+#EXTINF:-1 tvg-name="DOKU TV" group-title="Balkans" , DOKU TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1778938190abef6584f7d4
+#EXTINF:-1 tvg-name="DOMA" group-title="Balkans" , DOMA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=103994950237ebda801bd1
+#EXTINF:-1 tvg-name="E!" group-title="Balkans" , E!
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=151439412313da16b6a167
+#EXTINF:-1 tvg-name="ELITA8 LIVE 1" group-title="Balkans" , ELITA8 LIVE 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=25356219202817082f5826
+#EXTINF:-1 tvg-name="ELITA8 LIVE 2" group-title="Balkans" , ELITA8 LIVE 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=34982461288b5d3f7b20aa
+#EXTINF:-1 tvg-name="ELITA8 LIVE 3" group-title="Balkans" , ELITA8 LIVE 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=39910661768f5c24261820
+#EXTINF:-1 tvg-name="ELITA8 LIVE 4" group-title="Balkans" , ELITA8 LIVE 4
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=16065521440a58a46878d1
+#EXTINF:-1 tvg-name="EURO CINEMA 1" group-title="Balkans" , EURO CINEMA 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=22330202995c8fbf76343e
+#EXTINF:-1 tvg-name="EURO CINEMA 2" group-title="Balkans" , EURO CINEMA 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=32669259158962b40b26c6
+#EXTINF:-1 tvg-name="EURO CINEMA 3" group-title="Balkans" , EURO CINEMA 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=429244337148841116c3c5
+#EXTINF:-1 tvg-name="EURO CINEMA 4" group-title="Balkans" , EURO CINEMA 4
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=13082053074eeb0d5b7671
+#EXTINF:-1 tvg-name="EUROSPORT 1" group-title="Balkans" , EUROSPORT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2708573167936dca0433da
+#EXTINF:-1 tvg-name="EUROSPORT 1" group-title="Balkans" , EUROSPORT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3301884852f7e3e2f3539
+#EXTINF:-1 tvg-name="EUROSPORT 2" group-title="Balkans" , EUROSPORT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3872518463154364f3f61e
+#EXTINF:-1 tvg-name="EUROSPORT 2" group-title="Balkans" , EUROSPORT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=14102190293c65df6b8bfd
+#EXTINF:-1 tvg-name="EUROSPORT 2" group-title="Balkans" , EUROSPORT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4484161189ece1b35e72d
+#EXTINF:-1 tvg-name="EXTRA TV" group-title="Balkans" , EXTRA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2440641948c56fdcf23a9c
+#EXTINF:-1 tvg-name="FACE TV" group-title="Balkans" , FACE TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=80539849201e304ca4444
+#EXTINF:-1 tvg-name="FEDERALNA TELEVIZIJA" group-title="Balkans" , FEDERALNA TELEVIZIJA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1069797971c38e6d8c1c6
+#EXTINF:-1 tvg-name="FEDERALNA TV" group-title="Balkans" , FEDERALNA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=949584386e16dde970da9
+#EXTINF:-1 tvg-name="FIGHTBOX" group-title="Balkans" , FIGHTBOX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=22378741259dd66de17cde
+#EXTINF:-1 tvg-name="FILMBOX" group-title="Balkans" , FILMBOX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=104529469802f9d16a01cf
+#EXTINF:-1 tvg-name="FILMBOX EXTRA" group-title="Balkans" , FILMBOX EXTRA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=21741243995f01ef8cb948
+#EXTINF:-1 tvg-name="FOOD NETWORK" group-title="Balkans" , FOOD NETWORK
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3662258554e70aab92eeec
+#EXTINF:-1 tvg-name="FOOD NETWORK" group-title="Balkans" , FOOD NETWORK
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=429517847e6a0defe7254
+#EXTINF:-1 tvg-name="FOX" group-title="Balkans" , FOX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=445499990d3e8daeb0a73
+#EXTINF:-1 tvg-name="FOX" group-title="Balkans" , FOX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3554318857049c03f49cef
+#EXTINF:-1 tvg-name="FOX" group-title="Balkans" , FOX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=29341047228a44c27e42eb
+#EXTINF:-1 tvg-name="FOX CRIME" group-title="Balkans" , FOX CRIME
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4236308356f81872cb0903
+#EXTINF:-1 tvg-name="FOX CRIME" group-title="Balkans" , FOX CRIME
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=302695203943c46e59990b
+#EXTINF:-1 tvg-name="FOX CRIME" group-title="Balkans" , FOX CRIME
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=30607791319d2abcbb6d28
+#EXTINF:-1 tvg-name="FOX LIFE" group-title="Balkans" , FOX LIFE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3243625503b26c6511be66
+#EXTINF:-1 tvg-name="FOX LIFE" group-title="Balkans" , FOX LIFE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1228302300ac7e683c5bbb
+#EXTINF:-1 tvg-name="FOX MOVIES" group-title="Balkans" , FOX MOVIES
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=218323772820fa25ae7df4
+#EXTINF:-1 tvg-name="FOX MOVIES" group-title="Balkans" , FOX MOVIES
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4049881232af9dcc1d8292
+#EXTINF:-1 tvg-name="FOX MOVIES" group-title="Balkans" , FOX MOVIES
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=42571069423856d715c6e8
+#EXTINF:-1 tvg-name="GRAND 2" group-title="Balkans" , GRAND 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=38150460041e7137e9662
+#EXTINF:-1 tvg-name="GRAND TV" group-title="Balkans" , GRAND TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1537612094dc02d48ee822
+#EXTINF:-1 tvg-name="HAHA" group-title="Balkans" , HAHA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1788977439a2d53b994e94
+#EXTINF:-1 tvg-name="HAPPY TV" group-title="Balkans" , HAPPY TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=144221473016412995cae8
+#EXTINF:-1 tvg-name="HAYAT" group-title="Balkans" , HAYAT
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=314431705449554425cd08
+#EXTINF:-1 tvg-name="HAYAT" group-title="Balkans" , HAYAT
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=360126713306b4ebaa7f62
+#EXTINF:-1 tvg-name="HAYAT 2" group-title="Balkans" , HAYAT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=100596958162e17d64322e
+#EXTINF:-1 tvg-name="HAYAT FOLK" group-title="Balkans" , HAYAT FOLK
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=41383021009c1ea609b5af
+#EXTINF:-1 tvg-name="HAYAT FOLK BOX" group-title="Balkans" , HAYAT FOLK BOX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=13483695570eb49094424c
+#EXTINF:-1 tvg-name="HAYAT MUSIC" group-title="Balkans" , HAYAT MUSIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=20614584458247b196241
+#EXTINF:-1 tvg-name="HAYAT MUSIC BOX" group-title="Balkans" , HAYAT MUSIC BOX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2001231385db8d2490ee91
+#EXTINF:-1 tvg-name="HAYAT PLUS" group-title="Balkans" , HAYAT PLUS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=16546808548caa7974bd6
+#EXTINF:-1 tvg-name="HAYATOVCI" group-title="Balkans" , HAYATOVCI
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1368386480f25a600000e2
+#EXTINF:-1 tvg-name="HAYATOVCI" group-title="Balkans" , HAYATOVCI
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=426023763a8b1d841a486
+#EXTINF:-1 tvg-name="HAYATOVCI" group-title="Balkans" , HAYATOVCI
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=459328591dd7ca73b5b6c
+#EXTINF:-1 tvg-name="HBO" group-title="Balkans" , HBO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3988502808bff61640d55f
+#EXTINF:-1 tvg-name="HBO" group-title="Balkans" , HBO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2424553859ae5f624e7ea5
+#EXTINF:-1 tvg-name="HBO 2" group-title="Balkans" , HBO 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=38284514511eb3b5d1d4a8
+#EXTINF:-1 tvg-name="HBO 2" group-title="Balkans" , HBO 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=23150616886df6dcf74b43
+#EXTINF:-1 tvg-name="HBO 2" group-title="Balkans" , HBO 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=224998470733227c2d8f85
+#EXTINF:-1 tvg-name="HBO 3" group-title="Balkans" , HBO 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=364600570778eab75f1d47
+#EXTINF:-1 tvg-name="HBO 3" group-title="Balkans" , HBO 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3030196232f1760064ca32
+#EXTINF:-1 tvg-name="HBO 3" group-title="Balkans" , HBO 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1253444189e852182c4854
+#EXTINF:-1 tvg-name="HBO" group-title="Balkans" , HBO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1525351276d17e41766af9
+#EXTINF:-1 tvg-name="HEMA TV" group-title="Balkans" , HEMA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=6556369362fda4aea0baf
+#EXTINF:-1 tvg-name="HISTORY" group-title="Balkans" , HISTORY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1149646634a787bcf64142
+#EXTINF:-1 tvg-name="HISTORY 2" group-title="Balkans" , HISTORY 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=5464756805bdd93f6c38
+#EXTINF:-1 tvg-name="HISTORY 2" group-title="Balkans" , HISTORY 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=21335052f91335223882
+#EXTINF:-1 tvg-name="HISTORY CHANNEL" group-title="Balkans" , HISTORY CHANNEL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=176182637001cc69089af6
+#EXTINF:-1 tvg-name="HISTORY" group-title="Balkans" , HISTORY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=6394126234a5544194151
+#EXTINF:-1 tvg-name="HIT BRCKO" group-title="Balkans" , HIT BRCKO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=22531449257d7f9b538b04
+#EXTINF:-1 tvg-name="HIT TELEVIZIJA" group-title="Balkans" , HIT TELEVIZIJA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=11296897808a858489cbc0
+#EXTINF:-1 tvg-name="HNTV" group-title="Balkans" , HNTV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=9770988848f9981edfb12
+#EXTINF:-1 tvg-name="HRT 1" group-title="Balkans" , HRT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=36112656550d0169920f78
+#EXTINF:-1 tvg-name="HRT 2" group-title="Balkans" , HRT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=242640093568fe4af76604
+#EXTINF:-1 tvg-name="HRT 3" group-title="Balkans" , HRT 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2919225623ff32bbf8d4a2
+#EXTINF:-1 tvg-name="HRT 4" group-title="Balkans" , HRT 4
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=53470951129564831672e
+#EXTINF:-1 tvg-name="IDJ KIDS" group-title="Balkans" , IDJ KIDS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2494427928d850ae6af4d9
+#EXTINF:-1 tvg-name="IDJ TV" group-title="Balkans" , IDJ TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=7892930110575bcad578a
+#EXTINF:-1 tvg-name="INVESTIGATION DISCOVERY" group-title="Balkans" , INVESTIGATION DISCOVERY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=961900723fa4fb2873d1c
+#EXTINF:-1 tvg-name="IZVORNA TV" group-title="Balkans" , IZVORNA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2367813923d715be5989bf
+#EXTINF:-1 tvg-name="IZVORNA TV" group-title="Balkans" , IZVORNA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2180774477945a0d2820c8
+#EXTINF:-1 tvg-name="JIMJAM" group-title="Balkans" , JIMJAM
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1317195891480561ac3c9a
+#EXTINF:-1 tvg-name="JUGOTON TV" group-title="Balkans" , JUGOTON TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=23836010483bc6826a6f2f
+#EXTINF:-1 tvg-name="KANAL 6" group-title="Balkans" , KANAL 6
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3406290301414bcb28be03
+#EXTINF:-1 tvg-name="KCN 1" group-title="Balkans" , KCN 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=26348924231154e78a91ca
+#EXTINF:-1 tvg-name="KCN 2" group-title="Balkans" , KCN 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3668786775c3368d5ab18d
+#EXTINF:-1 tvg-name="KCN 3" group-title="Balkans" , KCN 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=38889778955e06457391fe
+#EXTINF:-1 tvg-name="KINO TV" group-title="Balkans" , KINO TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=139268029106884d3b5aef
+#EXTINF:-1 tvg-name="KLAPE I TAMBURE" group-title="Balkans" , KLAPE I TAMBURE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1571019946fb43ef68c250
+#EXTINF:-1 tvg-name="KLASIK TV" group-title="Balkans" , KLASIK TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=40198836382da8f746db53
+#EXTINF:-1 tvg-name="KLASIK TV" group-title="Balkans" , KLASIK TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2775951753b2eaa320006a
+#EXTINF:-1 tvg-name="LOONEY TUNES" group-title="Balkans" , LOONEY TUNES
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=21070376486e65ce54cf65
+#EXTINF:-1 tvg-name="LOV I RIBOLOV" group-title="Balkans" , LOV I RIBOLOV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=23738842185212796b484e
+#EXTINF:-1 tvg-name="LOV I RIBOLOV" group-title="Balkans" , LOV I RIBOLOV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=23244539580add0266c49f
+#EXTINF:-1 tvg-name="LOV I RIBOLOV" group-title="Balkans" , LOV I RIBOLOV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2710949016240901d6dad1
+#EXTINF:-1 tvg-name="LUD ZBUNJEN NORMALAN" group-title="Balkans" , LUD ZBUNJEN NORMALAN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1205199104c28c8353de8f
+#EXTINF:-1 tvg-name="M1 FILM" group-title="Balkans" , M1 FILM
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=861731842cc3777ddb02a
+#EXTINF:-1 tvg-name="MASA I MEDO" group-title="Balkans" , MASA I MEDO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=428491796b50be376e4f9
+#EXTINF:-1 tvg-name="MAXCRO SELECT 2" group-title="Balkans" , MAXCRO SELECT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=333385274844b924e27d0
+#EXTINF:-1 tvg-name="MAXCRO SELECT 3" group-title="Balkans" , MAXCRO SELECT 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=784279434e7435d6ec50b
+#EXTINF:-1 tvg-name="MAXCRO SELECT 6" group-title="Balkans" , MAXCRO SELECT 6
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3865028858e39c70c6c240
+#EXTINF:-1 tvg-name="MAXCRO SELECT 8" group-title="Balkans" , MAXCRO SELECT 8
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=150045250737f2cba5f463
+#EXTINF:-1 tvg-name="MAXCRO SELECT 9" group-title="Balkans" , MAXCRO SELECT 9
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1678720811042c10a6e765
+#EXTINF:-1 tvg-name="MINI TV" group-title="Balkans" , MINI TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=27865462926e263f26381a
+#EXTINF:-1 tvg-name="MINI TV" group-title="Balkans" , MINI TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2111332007379969d1f3a8
+#EXTINF:-1 tvg-name="MINIMAX" group-title="Balkans" , MINIMAX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=269047042446f7c6beccaa
+#EXTINF:-1 tvg-name="MOJA TV PREMIJER LIGA" group-title="Balkans" , MOJA TV PREMIJER LIGA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1081537963012cd6e802ff
+#EXTINF:-1 tvg-name="MTV" group-title="Balkans" , MTV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2059729489211e9e42ccb0
+#EXTINF:-1 tvg-name="MTV 00S" group-title="Balkans" , MTV 00S
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=126558667636057bdc4ebd
+#EXTINF:-1 tvg-name="MTV HITS" group-title="Balkans" , MTV HITS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=23083357945587ee994dfe
+#EXTINF:-1 tvg-name="MTV IGMAN" group-title="Balkans" , MTV IGMAN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=6956079603096a2e7a474
+#EXTINF:-1 tvg-name="MY TV" group-title="Balkans" , MY TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=243810847895c8fb7aca2
+#EXTINF:-1 tvg-name="N1" group-title="Balkans" , N1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=134877729080b41c2e8b10
+#EXTINF:-1 tvg-name="N1 SRB" group-title="Balkans" , N1 SRB
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=282601847492b9bef6c11c
+#EXTINF:-1 tvg-name="NAT GEO" group-title="Balkans" , NAT GEO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=82230101661deab071c59
+#EXTINF:-1 tvg-name="NAT GEO" group-title="Balkans" , NAT GEO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3939261835099f25513c85
+#EXTINF:-1 tvg-name="NAT GEO WILD" group-title="Balkans" , NAT GEO WILD
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=31910340748575567b2bde
+#EXTINF:-1 tvg-name="NAT GEO WILD" group-title="Balkans" , NAT GEO WILD
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2112036279dc03a899227e
+#EXTINF:-1 tvg-name="NATIONAL GEO WILD" group-title="Balkans" , NATIONAL GEO WILD
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=158902437515d122bf2316
+#EXTINF:-1 tvg-name="NATIONAL GEOGRAPHIC" group-title="Balkans" , NATIONAL GEOGRAPHIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1939231416d65074640526
+#EXTINF:-1 tvg-name="NEON TV" group-title="Balkans" , NEON TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=947374497bfe74e7d41aa
+#EXTINF:-1 tvg-name="NICK JR" group-title="Balkans" , NICK JR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=10865258121dc928a1f18c
+#EXTINF:-1 tvg-name="NICKELODEON" group-title="Balkans" , NICKELODEON
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3688484569a4182c3ada2a
+#EXTINF:-1 tvg-name="NICKELODEON" group-title="Balkans" , NICKELODEON
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=176200190712ce737d7e5c
+#EXTINF:-1 tvg-name="NICKELODEON HR" group-title="Balkans" , NICKELODEON HR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=5439179005532ebeddc3b
+#EXTINF:-1 tvg-name="NICKELODEON HR" group-title="Balkans" , NICKELODEON HR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1246262761880d74bf9ed1
+#EXTINF:-1 tvg-name="NICKJR HR" group-title="Balkans" , NICKJR HR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3723378765afea937f01a9
+#EXTINF:-1 tvg-name="NICKTOONS" group-title="Balkans" , NICKTOONS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2189044746402e9de931c8
+#EXTINF:-1 tvg-name="NOVA BH" group-title="Balkans" , NOVA BH
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4232673163e80679f8cd79
+#EXTINF:-1 tvg-name="NOVA BH" group-title="Balkans" , NOVA BH
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=66312482426752136fe9a
+#EXTINF:-1 tvg-name="NOVA M" group-title="Balkans" , NOVA M
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3470043142621865e75fa5
+#EXTINF:-1 tvg-name="NOVA SERIES" group-title="Balkans" , NOVA SERIES
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1184051403215df24bb6f0
+#EXTINF:-1 tvg-name="NTVIC KAKANJ" group-title="Balkans" , NTVIC KAKANJ
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=7326364041180beeae413
+#EXTINF:-1 tvg-name="O KANAL" group-title="Balkans" , O KANAL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=38960950461718c3bf4607
+#EXTINF:-1 tvg-name="O KANAL MUSIC" group-title="Balkans" , O KANAL MUSIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=786558223d38124fa0507
+#EXTINF:-1 tvg-name="OBN" group-title="Balkans" , OBN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3604925827ea5eb5b6b86
+#EXTINF:-1 tvg-name="OBN" group-title="Balkans" , OBN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=174934188519e65e1e9ae6
+#EXTINF:-1 tvg-name="OTV VALENTINO" group-title="Balkans" , OTV VALENTINO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2426904498081805a01fc5
+#EXTINF:-1 tvg-name="OTV VALENTINO" group-title="Balkans" , OTV VALENTINO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3149793644979c41b9c6ad
+#EXTINF:-1 tvg-name="PEPA PRAŠCIC" group-title="Balkans" , PEPA PRAŠCIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=23222020627239dcc4c3b3
+#EXTINF:-1 tvg-name="PIKABOO" group-title="Balkans" , PIKABOO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=41625829379eb56f503aaa
+#EXTINF:-1 tvg-name="PIKABOO" group-title="Balkans" , PIKABOO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2566968310fbf9fbbee7c0
+#EXTINF:-1 tvg-name="PINK 1" group-title="Balkans" , PINK 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2085201572600363e95295
+#EXTINF:-1 tvg-name="PINK 1" group-title="Balkans" , PINK 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=30139414499d2921ca2bbe
+#EXTINF:-1 tvg-name="PINK 3" group-title="Balkans" , PINK 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=109704644981092d98042
+#EXTINF:-1 tvg-name="PINK 3" group-title="Balkans" , PINK 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3378858921ef0df7a2a672
+#EXTINF:-1 tvg-name="PINK ACTION" group-title="Balkans" , PINK ACTION
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1266026394aad2b141e7fb
+#EXTINF:-1 tvg-name="PINK BH" group-title="Balkans" , PINK BH
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2333021344470c58491150
+#EXTINF:-1 tvg-name="PINK BH" group-title="Balkans" , PINK BH
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=13547664515c4d52a0b3ce
+#EXTINF:-1 tvg-name="PINK BRAVO" group-title="Balkans" , PINK BRAVO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=18584216914c57c99ce1e0
+#EXTINF:-1 tvg-name="PINK CLASSIC" group-title="Balkans" , PINK CLASSIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=366694651455ae069dfcf
+#EXTINF:-1 tvg-name="PINK COMEDY" group-title="Balkans" , PINK COMEDY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=305167554206e64f04a5fc
+#EXTINF:-1 tvg-name="PINK CRIME & MYSTERY" group-title="Balkans" , PINK CRIME & MYSTERY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1398596310697cbe883236
+#EXTINF:-1 tvg-name="PINK CRIME & MYSTERY" group-title="Balkans" , PINK CRIME & MYSTERY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=133454273755047198859f
+#EXTINF:-1 tvg-name="PINK EXTRA" group-title="Balkans" , PINK EXTRA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=23175817329dd595956518
+#EXTINF:-1 tvg-name="PINK FAMILY" group-title="Balkans" , PINK FAMILY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=29693151610a1183336702
+#EXTINF:-1 tvg-name="PINK FAMILY" group-title="Balkans" , PINK FAMILY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=41253514136212d93e1452
+#EXTINF:-1 tvg-name="PINK FILM" group-title="Balkans" , PINK FILM
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=237557944e3ca1bbb7ed0
+#EXTINF:-1 tvg-name="PINK FOLK" group-title="Balkans" , PINK FOLK
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2824290269848d2d9c3ff3
+#EXTINF:-1 tvg-name="PINK FOLK 1" group-title="Balkans" , PINK FOLK 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4118748881e9e5a9592c1b
+#EXTINF:-1 tvg-name="PINK FOLK 1" group-title="Balkans" , PINK FOLK 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=295913996576720d3f819e
+#EXTINF:-1 tvg-name="PINK FOLK 2" group-title="Balkans" , PINK FOLK 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3000984577f2d89adbf9ae
+#EXTINF:-1 tvg-name="PINK FOLK 2" group-title="Balkans" , PINK FOLK 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=41565958852fc3186179ff
+#EXTINF:-1 tvg-name="PINK HAHA" group-title="Balkans" , PINK HAHA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1982606330ff7f8b8f5ac0
+#EXTINF:-1 tvg-name="PINK HAHA" group-title="Balkans" , PINK HAHA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=101941555702a0a0f22a5c
+#EXTINF:-1 tvg-name="PINK HITS" group-title="Balkans" , PINK HITS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1628980320c53e528be36c
+#EXTINF:-1 tvg-name="PINK HITS 2" group-title="Balkans" , PINK HITS 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=163552861106f96ede3fcb
+#EXTINF:-1 tvg-name="PINK HORROR" group-title="Balkans" , PINK HORROR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1475437684814169bb278f
+#EXTINF:-1 tvg-name="PINK HORROR" group-title="Balkans" , PINK HORROR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3176281207d666a44ce34
+#EXTINF:-1 tvg-name="PINK KIDS" group-title="Balkans" , PINK KIDS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2796447463a799dd2059dc
+#EXTINF:-1 tvg-name="PINK KIDS" group-title="Balkans" , PINK KIDS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3963699480f3d6ea042b92
+#EXTINF:-1 tvg-name="PINK KONCERT" group-title="Balkans" , PINK KONCERT
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=357360011645073c60dcd8
+#EXTINF:-1 tvg-name="PINK KUVAR" group-title="Balkans" , PINK KUVAR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=24813824551dbb565879b2
+#EXTINF:-1 tvg-name="PINK LOL" group-title="Balkans" , PINK LOL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1318827435f2974d6304df
+#EXTINF:-1 tvg-name="PINK M" group-title="Balkans" , PINK M
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=240799463102a0e0b5c5dd
+#EXTINF:-1 tvg-name="PINK MOVIES" group-title="Balkans" , PINK MOVIES
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=34341117849ce85e326dd4
+#EXTINF:-1 tvg-name="PINK MOVIES" group-title="Balkans" , PINK MOVIES
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2309986692debd20f5ec74
+#EXTINF:-1 tvg-name="PINK MUSIC 1" group-title="Balkans" , PINK MUSIC 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=9466611761d0cbd8402c0
+#EXTINF:-1 tvg-name="PINK MUSIC 2" group-title="Balkans" , PINK MUSIC 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2144116200fe7a46e16969
+#EXTINF:-1 tvg-name="PINK N ROLL" group-title="Balkans" , PINK N ROLL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3278309033f77dbf4d17aa
+#EXTINF:-1 tvg-name="PINK PEDIA" group-title="Balkans" , PINK PEDIA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2231709942e6f923259f15
+#EXTINF:-1 tvg-name="PINK PEDIA" group-title="Balkans" , PINK PEDIA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=42044568084f24d9bf890f
+#EXTINF:-1 tvg-name="PINK PLUS" group-title="Balkans" , PINK PLUS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=500020483d47c872f5e8f
+#EXTINF:-1 tvg-name="PINK PREMIUM" group-title="Balkans" , PINK PREMIUM
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=67105958271e823838259
+#EXTINF:-1 tvg-name="PINK REALITY" group-title="Balkans" , PINK REALITY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=197310012350730d08c314
+#EXTINF:-1 tvg-name="PINK REALITY" group-title="Balkans" , PINK REALITY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4167644502a8454c987e05
+#EXTINF:-1 tvg-name="PINK ROMANCE" group-title="Balkans" , PINK ROMANCE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=16428642491a68b00f1b3b
+#EXTINF:-1 tvg-name="PINK ROMANCE" group-title="Balkans" , PINK ROMANCE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=39614027406e316680e700
+#EXTINF:-1 tvg-name="PINK SCI FI & FANTASY" group-title="Balkans" , PINK SCI FI & FANTASY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=230982866601515ead5819
+#EXTINF:-1 tvg-name="PINK SERIJE" group-title="Balkans" , PINK SERIJE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4198860512d52937998194
+#EXTINF:-1 tvg-name="PINK SHOW" group-title="Balkans" , PINK SHOW
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=8178938385fecf3e7109e
+#EXTINF:-1 tvg-name="PINK SOAP" group-title="Balkans" , PINK SOAP
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=21022356808fd30b333799
+#EXTINF:-1 tvg-name="PINK SOAP" group-title="Balkans" , PINK SOAP
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=933410271c1c98b481107
+#EXTINF:-1 tvg-name="PINK SUPER KIDS" group-title="Balkans" , PINK SUPER KIDS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=389233413760f3f6a20a34
+#EXTINF:-1 tvg-name="PINK SUPER KIDS" group-title="Balkans" , PINK SUPER KIDS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=469885336af821fe5f453
+#EXTINF:-1 tvg-name="PINK THRILLER" group-title="Balkans" , PINK THRILLER
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=19013606512b3dba35b74d
+#EXTINF:-1 tvg-name="PINK THRILLER" group-title="Balkans" , PINK THRILLER
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1572807593c712cadc3a82
+#EXTINF:-1 tvg-name="PINK ZABAVA" group-title="Balkans" , PINK ZABAVA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=25079908584b83506c1a0c
+#EXTINF:-1 tvg-name="PINK ZABAVA" group-title="Balkans" , PINK ZABAVA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3496156646edb37fdc94ec
+#EXTINF:-1 tvg-name="POSAVINA TV" group-title="Balkans" , POSAVINA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3130225182885f06f56411
+#EXTINF:-1 tvg-name="PRVA KICK" group-title="Balkans" , PRVA KICK
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3746124118c2c8f6a0b742
+#EXTINF:-1 tvg-name="PRVA MAX" group-title="Balkans" , PRVA MAX
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1795614240dfff9286fa35
+#EXTINF:-1 tvg-name="PRVA PLUS" group-title="Balkans" , PRVA PLUS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=70041146550f95d78e88d
+#EXTINF:-1 tvg-name="PRVA TV" group-title="Balkans" , PRVA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=509436564958b92e6ee0
+#EXTINF:-1 tvg-name="PRVA WORLD TV" group-title="Balkans" , PRVA WORLD TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=240416575e3e90c14da71
+#EXTINF:-1 tvg-name="RED TV" group-title="Balkans" , RED TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4071939005149a42114723
+#EXTINF:-1 tvg-name="RTCG 1" group-title="Balkans" , RTCG 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3061453431a30e9a53065c
+#EXTINF:-1 tvg-name="RTCG 2" group-title="Balkans" , RTCG 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4057622695c3db2436550c
+#EXTINF:-1 tvg-name="RTCG SAT" group-title="Balkans" , RTCG SAT
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=78882695294ebe4f5072c
+#EXTINF:-1 tvg-name="RTL" group-title="Balkans" , RTL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=31579755025dacd5356954
+#EXTINF:-1 tvg-name="RTL" group-title="Balkans" , RTL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3238173013b86b91bd879e
+#EXTINF:-1 tvg-name="RTL 2" group-title="Balkans" , RTL 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1457742501f4517c93fd5e
+#EXTINF:-1 tvg-name="RTL ADRIA" group-title="Balkans" , RTL ADRIA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1016762712c0a2e57b1d20
+#EXTINF:-1 tvg-name="RTL CRIME" group-title="Balkans" , RTL CRIME
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2742070672fbdbee2645fa
+#EXTINF:-1 tvg-name="RTL CRIME" group-title="Balkans" , RTL CRIME
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2708798092a688925c541e
+#EXTINF:-1 tvg-name="RTL KOCKICA" group-title="Balkans" , RTL KOCKICA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=325175835755b23d5a67c8
+#EXTINF:-1 tvg-name="RTL KOCKICA" group-title="Balkans" , RTL KOCKICA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1930307647e6da5d86a219
+#EXTINF:-1 tvg-name="RTL LIVING" group-title="Balkans" , RTL LIVING
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=29835855769fc97e479df3
+#EXTINF:-1 tvg-name="RTL LIVING" group-title="Balkans" , RTL LIVING
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=31719353027224088538fb
+#EXTINF:-1 tvg-name="RTL PASSION" group-title="Balkans" , RTL PASSION
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2764286316efe9c3f71a31
+#EXTINF:-1 tvg-name="RTL PASSION" group-title="Balkans" , RTL PASSION
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=37095943075b8175a2a72
+#EXTINF:-1 tvg-name="RTL PLUS" group-title="Balkans" , RTL PLUS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=41348491747c01c630f0f3
+#EXTINF:-1 tvg-name="RTRS PLUS" group-title="Balkans" , RTRS PLUS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=9285170336cd1c9d46678
+#EXTINF:-1 tvg-name="RTRS TV" group-title="Balkans" , RTRS TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=40060161671cba7a23396b
+#EXTINF:-1 tvg-name="RTS 1" group-title="Balkans" , RTS 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3977868689d54dc8291065
+#EXTINF:-1 tvg-name="RTS 2" group-title="Balkans" , RTS 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2864254785c76441a8d8b4
+#EXTINF:-1 tvg-name="RTS 3" group-title="Balkans" , RTS 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2547590897a7c27ab00b51
+#EXTINF:-1 tvg-name="RTS DRAMA" group-title="Balkans" , RTS DRAMA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=10478100312e3d271a1e5e
+#EXTINF:-1 tvg-name="RTS SVET" group-title="Balkans" , RTS SVET
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3688766735259a760b5569
+#EXTINF:-1 tvg-name="RTS TREZOR" group-title="Balkans" , RTS TREZOR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=50658936799bd5f78954f
+#EXTINF:-1 tvg-name="RTS ZIVOT" group-title="Balkans" , RTS ZIVOT
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=10081322967cf80bdd9ae7
+#EXTINF:-1 tvg-name="RTV 1" group-title="Balkans" , RTV 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3206634038b15ca3a86007
+#EXTINF:-1 tvg-name="RTV BUGOJNO" group-title="Balkans" , RTV BUGOJNO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4020822681b66b0f8a5e6a
+#EXTINF:-1 tvg-name="RTV CAZIN" group-title="Balkans" , RTV CAZIN
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2808803907821343f996d3
+#EXTINF:-1 tvg-name="RTV HERCEG BOSNE" group-title="Balkans" , RTV HERCEG BOSNE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=546689730898951bfa9c1
+#EXTINF:-1 tvg-name="RTV SANA" group-title="Balkans" , RTV SANA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1519487790deb3275981e5
+#EXTINF:-1 tvg-name="RTV TK TUZLA" group-title="Balkans" , RTV TK TUZLA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=287149973663b768ffe3a
+#EXTINF:-1 tvg-name="RTV VISOKO" group-title="Balkans" , RTV VISOKO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=754651832d6bed158cb3f
+#EXTINF:-1 tvg-name="RTV ZENICA" group-title="Balkans" , RTV ZENICA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=134098158eb3ad346d447
+#EXTINF:-1 tvg-name="SANDZAK TV" group-title="Balkans" , SANDZAK TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3048433684a4d8e155aae
+#EXTINF:-1 tvg-name="SCIFI" group-title="Balkans" , SCIFI
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=29810472121c5a44a29660
+#EXTINF:-1 tvg-name="SCIFI" group-title="Balkans" , SCIFI
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1488837929a685a776f16c
+#EXTINF:-1 tvg-name="SEHARA TV" group-title="Balkans" , SEHARA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=866066055e3826f40993e
+#EXTINF:-1 tvg-name="SEVDAH TV" group-title="Balkans" , SEVDAH TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2738118545bb667805e75f
+#EXTINF:-1 tvg-name="SEVDAH TV" group-title="Balkans" , SEVDAH TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=270427969317d98878e510
+#EXTINF:-1 tvg-name="SMART TELEVIZIJA" group-title="Balkans" , SMART TELEVIZIJA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=31256876854ddb2d5db324
+#EXTINF:-1 tvg-name="SOBRANISKI KANAL" group-title="Balkans" , SOBRANISKI KANAL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4026229012c5b02133fe8a
+#EXTINF:-1 tvg-name="SOS KANAL" group-title="Balkans" , SOS KANAL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=34057304660b199e9243e3
+#EXTINF:-1 tvg-name="SPORT KLUB 1" group-title="Balkans" , SPORT KLUB 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=41330207217aa79df1c54d
+#EXTINF:-1 tvg-name="SPORT KLUB 1" group-title="Balkans" , SPORT KLUB 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2074791740594c1982a4a6
+#EXTINF:-1 tvg-name="SPORT KLUB 2" group-title="Balkans" , SPORT KLUB 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2985860833ea6a84418355
+#EXTINF:-1 tvg-name="SPORT KLUB 2" group-title="Balkans" , SPORT KLUB 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=42925405451380e15e563c
+#EXTINF:-1 tvg-name="SPORT KLUB 2" group-title="Balkans" , SPORT KLUB 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=29364832614f92943cae8f
+#EXTINF:-1 tvg-name="SPORT KLUB 3" group-title="Balkans" , SPORT KLUB 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2358818641641a309175c3
+#EXTINF:-1 tvg-name="SPORT KLUB 3" group-title="Balkans" , SPORT KLUB 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3267023153bffa7297819c
+#EXTINF:-1 tvg-name="SPORT KLUB 3" group-title="Balkans" , SPORT KLUB 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=23764060eb3add43672a
+#EXTINF:-1 tvg-name="SPORT KLUB 4" group-title="Balkans" , SPORT KLUB 4
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1052273473034e8baa4dc9
+#EXTINF:-1 tvg-name="SPORT KLUB 4" group-title="Balkans" , SPORT KLUB 4
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1889144097ee099099e6aa
+#EXTINF:-1 tvg-name="SPORT KLUB 5" group-title="Balkans" , SPORT KLUB 5
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=130823899378e407220306
+#EXTINF:-1 tvg-name="SPORT KLUB 7" group-title="Balkans" , SPORT KLUB 7
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=926578673d81f3fae6577
+#EXTINF:-1 tvg-name="SPORT KLUB 8" group-title="Balkans" , SPORT KLUB 8
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=30436802889bfdd23a8db9
+#EXTINF:-1 tvg-name="SPORT KLUB GOLF" group-title="Balkans" , SPORT KLUB GOLF
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3604260757fd6f08844252
+#EXTINF:-1 tvg-name="SPORT KLUB GOLF" group-title="Balkans" , SPORT KLUB GOLF
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1906574408424828a87b6a
+#EXTINF:-1 tvg-name="SPORT TV 1" group-title="Balkans" , SPORT TV 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=164516264852a71032fe0e
+#EXTINF:-1 tvg-name="SPORTSKA TV" group-title="Balkans" , SPORTSKA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=15830590294f5a5147e12f
+#EXTINF:-1 tvg-name="STAR CHANNEL" group-title="Balkans" , STAR CHANNEL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=29961322988408a510f34b
+#EXTINF:-1 tvg-name="STAR CRIME" group-title="Balkans" , STAR CRIME
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=852536790edc00ee705ab
+#EXTINF:-1 tvg-name="STUDIO B" group-title="Balkans" , STUDIO B
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=383038098665b88591aca6
+#EXTINF:-1 tvg-name="SUPER STAR TV" group-title="Balkans" , SUPER STAR TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1773133498d35bd28acd37
+#EXTINF:-1 tvg-name="SUPER TV" group-title="Balkans" , SUPER TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2327216525a34fcf2f636f
+#EXTINF:-1 tvg-name="TELEVIZIJA 5" group-title="Balkans" , TELEVIZIJA 5
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2748963032ba71225fec24
+#EXTINF:-1 tvg-name="TK" group-title="Balkans" , TK
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1095462105238ff515ba97
+#EXTINF:-1 tvg-name="TLC" group-title="Balkans" , TLC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=20704510846af6e4a6d0b6
+#EXTINF:-1 tvg-name="TLC" group-title="Balkans" , TLC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=29905233473128e2fb7a8d
+#EXTINF:-1 tvg-name="TLC" group-title="Balkans" , TLC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3473390408b96835e9b803
+#EXTINF:-1 tvg-name="TNT KIDS" group-title="Balkans" , TNT KIDS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=372159048598cd4ba7e0a8
+#EXTINF:-1 tvg-name="TOM AND JERRY" group-title="Balkans" , TOM AND JERRY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=829106058df92141504be
+#EXTINF:-1 tvg-name="TOM AND JERRY" group-title="Balkans" , TOM AND JERRY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4437241164c4096c76f75
+#EXTINF:-1 tvg-name="TOP TV" group-title="Balkans" , TOP TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=22929802964d488bbfc247
+#EXTINF:-1 tvg-name="TOXIC" group-title="Balkans" , TOXIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2096109922b828df8c3880
+#EXTINF:-1 tvg-name="TRAVEL CHANNEL" group-title="Balkans" , TRAVEL CHANNEL
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4948670441cfc668d960c
+#EXTINF:-1 tvg-name="TV 1" group-title="Balkans" , TV 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4273556163ca8957553d5f
+#EXTINF:-1 tvg-name="TV 1000" group-title="Balkans" , TV 1000
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1998323184321c2dddc1da
+#EXTINF:-1 tvg-name="TV 5" group-title="Balkans" , TV 5
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=188345347ee955e3b8a9c
+#EXTINF:-1 tvg-name="TV 5 ISLAM" group-title="Balkans" , TV 5 ISLAM
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=297528514828946135ad7b
+#EXTINF:-1 tvg-name="TV BANOVINA" group-title="Balkans" , TV BANOVINA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3793523698d5a2081b62ea
+#EXTINF:-1 tvg-name="TV GLAS DRINE" group-title="Balkans" , TV GLAS DRINE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3842226300cff236f7014f
+#EXTINF:-1 tvg-name="TV GLAS DRINE" group-title="Balkans" , TV GLAS DRINE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=34578223703e9dcad1ac5b
+#EXTINF:-1 tvg-name="TV ISTOK" group-title="Balkans" , TV ISTOK
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=13818381469eedcffdfc81
+#EXTINF:-1 tvg-name="TV K3" group-title="Balkans" , TV K3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1956244714d2be96515a3a
+#EXTINF:-1 tvg-name="TV NASHA" group-title="Balkans" , TV NASHA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2640869214735851c94a8d
+#EXTINF:-1 tvg-name="TV NOVI PAZAR" group-title="Balkans" , TV NOVI PAZAR
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=26827488490130e7d0c292
+#EXTINF:-1 tvg-name="TV SARAJEVO" group-title="Balkans" , TV SARAJEVO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1022425106f39d58c3b009
+#EXTINF:-1 tvg-name="TV SEHARA" group-title="Balkans" , TV SEHARA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=9735466830c44ed9bc7
+#EXTINF:-1 tvg-name="TV SEVDAH" group-title="Balkans" , TV SEVDAH
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=301672545627b9da91f3a7
+#EXTINF:-1 tvg-name="TV SLON" group-title="Balkans" , TV SLON
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=192171259595af8e587aae
+#EXTINF:-1 tvg-name="TV SLON EXTRA" group-title="Balkans" , TV SLON EXTRA
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3927409887fa81c14f287
+#EXTINF:-1 tvg-name="TV USK" group-title="Balkans" , TV USK
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=532341749bee51f367be6
+#EXTINF:-1 tvg-name="TV VIJESTI CG" group-title="Balkans" , TV VIJESTI CG
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=14642673144542da7f17ed
+#EXTINF:-1 tvg-name="TV1000" group-title="Balkans" , TV1000
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2742200248d3d6d26d5266
+#EXTINF:-1 tvg-name="TVSA SARAJEVO" group-title="Balkans" , TVSA SARAJEVO
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3605622874598bc0d9662a
+#EXTINF:-1 tvg-name="UNA TV" group-title="Balkans" , UNA TV
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=32215092484df8c31fba1e
+#EXTINF:-1 tvg-name="VALENTINO MUSIC" group-title="Balkans" , VALENTINO MUSIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=283488957765bdf3a7fbe5
+#EXTINF:-1 tvg-name="VAVOOM" group-title="Balkans" , VAVOOM
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1411303991eedfef95863b
+#EXTINF:-1 tvg-name="VIASAT EXPLORE" group-title="Balkans" , VIASAT EXPLORE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2538406656f2c8d3d720b9
+#EXTINF:-1 tvg-name="VIASAT EXPLORE" group-title="Balkans" , VIASAT EXPLORE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=22307995102b2c612a2336
+#EXTINF:-1 tvg-name="VIASAT EXPLORE" group-title="Balkans" , VIASAT EXPLORE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=425190646997f8553ad3bd
+#EXTINF:-1 tvg-name="VIASAT HISTORY" group-title="Balkans" , VIASAT HISTORY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=280957952963da455a8207
+#EXTINF:-1 tvg-name="VIASAT HISTORY" group-title="Balkans" , VIASAT HISTORY
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3444914860afa903f6bb69
+#EXTINF:-1 tvg-name="VIASAT KINO PREMIERE" group-title="Balkans" , VIASAT KINO PREMIERE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2825034194be2aa41a9a2
+#EXTINF:-1 tvg-name="VIASAT NATURE" group-title="Balkans" , VIASAT NATURE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=4180679982aef184576f8a
+#EXTINF:-1 tvg-name="VIASAT NATURE" group-title="Balkans" , VIASAT NATURE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=42741837621fc0a608121b
+#EXTINF:-1 tvg-name="VIASAT NATURE" group-title="Balkans" , VIASAT NATURE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3587917964c59ceb9ac7e9
+#EXTINF:-1 tvg-name="X-TOXIC" group-title="Balkans" , X-TOXIC
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=129576261537e50efe0fae
+#EXTINF:-1 tvg-name="ZADRUGA 1" group-title="Balkans" , ZADRUGA 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=12061961492a424b136766
+#EXTINF:-1 tvg-name="ZADRUGA 2" group-title="Balkans" , ZADRUGA 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=454998951290c544693
+#EXTINF:-1 tvg-name="ZADRUGA 3" group-title="Balkans" , ZADRUGA 3
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=1025852629c27af6c98c43
+#EXTINF:-1 tvg-name="ZADRUGA 4" group-title="Balkans" , ZADRUGA 4
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2399508677be8f76dfa794
+#EXTINF:-1 tvg-name="ZIVINICE" group-title="Balkans" , ZIVINICE
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=14166662087ff3f58b7792
